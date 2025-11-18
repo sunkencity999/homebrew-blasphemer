@@ -4,7 +4,7 @@ class Blasphemer < Formula
   desc "Enhanced fork of Heretic - Remove censorship from LLMs on macOS"
   homepage "https://github.com/sunkencity999/blasphemer"
   url "https://github.com/sunkencity999/blasphemer/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "" # Will be filled after first release
+  sha256 "b9a691e4f8827ad8b499a2384dcc0818a854fb5eddc6580a1181bd184fd0e590"
   license "AGPL-3.0-or-later"
   head "https://github.com/sunkencity999/blasphemer.git", branch: "master"
 
